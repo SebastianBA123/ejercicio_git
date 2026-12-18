@@ -1,0 +1,42 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+
+.img-log{
+  height: 100px;
+  border-radius: 100px;
+}
+#img-log {
+  height: 100px;
+  border-radius: 100px;
+}
+
+main{
+  margin-bottom: 100px;
+}
+
+.card{
+  margin-top: 100px;
+  
+}
+/* footer{
+margin-bottom: 500px;
+} */
+
+.foot a{
+  text-decoration: none;
+
+
+}
+
+/* .card{
+  margin-top: 180px;
+} */
+
+/* // Small devices (landscape phones, 576px and up) */
+@media (min-width: 320px )  {
+  .foot{
+   justify-content: center;
+  }
+}
